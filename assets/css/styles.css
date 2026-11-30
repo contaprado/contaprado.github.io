@@ -277,3 +277,11 @@ img { max-width: 100%; height: auto; display: block; }
 .faq__mas:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
 .contacto__redes { margin-top: 14px; color: var(--tinta-suave); font-size: .95rem; }
 .contacto__redes a { font-weight: 700; }
+@media (max-width: 639px) {
+  .pie { padding-top: 32px; }
+  .pie__interior { gap: 18px; }
+  .pie__logo { height: 38px; margin-bottom: 10px; }
+  .pie__nav ul, .pie__contacto { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+  .pie__nav a, .pie__contacto a, .pie__cookies { min-height: 40px; overflow-wrap: anywhere; }
+  .pie__legal { margin-top: 18px; padding-top: 14px; }
+}
