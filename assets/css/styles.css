@@ -365,3 +365,23 @@ img { max-width: 100%; height: auto; display: block; }
   .articulo__cta { margin-top: 32px; padding: 22px 18px; }
   .articulo__fuentes { margin-top: 28px; }
 }
+
+/* Móvil: ajustes finos de ritmo vertical */
+@media (max-width: 639px) {
+  .seccion__encabezado { margin-bottom: 24px; }
+  .hero__titulo { font-size: clamp(1.95rem, 8.4vw, 2.2rem); margin-top: 12px; }
+  .hero__subtitulo { font-size: .98rem; }
+  .hero__acciones { gap: 10px; }
+  .boton { min-height: 44px; padding: 10px 20px; }
+  .sobre-mi__texto { gap: 12px; margin-top: 16px; font-size: .97rem; }
+  .sobre-mi__destacado { margin-top: 18px; padding: 12px 0 12px 14px; font-size: 1.03rem; }
+  .credenciales { gap: 16px; margin-top: 20px; padding-top: 16px; }
+  .credenciales h3 { font-size: 1rem; }
+  .credenciales ul { gap: 3px; margin-top: 6px; font-size: .86rem; }
+  .perfil-adrian { gap: 24px; }
+  .perfil__foto { aspect-ratio: 3 / 2; }
+  .contacto { gap: 28px; }
+  .contacto__directo { margin-top: 18px; }
+  .formulario { gap: 14px; padding: 20px; }
+  .formulario textarea { min-height: 96px; }
+}
