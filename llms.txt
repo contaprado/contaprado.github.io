@@ -29,4 +29,5 @@
 
 ## Páginas
 - [Inicio, servicios, quiénes somos y preguntas frecuentes](https://contaprado.github.io/)
+- [Blog: guías sobre impuestos, planillas y contabilidad en Costa Rica](https://contaprado.github.io/blog/)
 - [Política de privacidad](https://contaprado.github.io/privacidad.html)
