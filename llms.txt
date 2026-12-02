@@ -19,7 +19,7 @@
 - Diagnóstico contable para revisar la situación de un negocio o una contabilidad atrasada.
 
 ## Contacto
-- Sitio web: https://contaprado.github.io/
+- Sitio web: https://apecr.com/
 - WhatsApp: https://wa.me/50689168077
 - Correo: contaprado26@gmail.com
 - Reseñas en Google: https://g.page/r/CXoRK9jvTEf7EBM/review
@@ -28,6 +28,6 @@
 - Facebook: https://www.facebook.com/profile.php?id=61597114286288
 
 ## Páginas
-- [Inicio, servicios, quiénes somos y preguntas frecuentes](https://contaprado.github.io/)
-- [Blog: guías sobre impuestos, planillas y contabilidad en Costa Rica](https://contaprado.github.io/blog/)
-- [Política de privacidad](https://contaprado.github.io/privacidad.html)
+- [Inicio, servicios, quiénes somos y preguntas frecuentes](https://apecr.com/)
+- [Blog: guías sobre impuestos, planillas y contabilidad en Costa Rica](https://apecr.com/blog/)
+- [Política de privacidad](https://apecr.com/privacidad.html)

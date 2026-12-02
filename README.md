@@ -7,7 +7,7 @@ Está construido únicamente con HTML5, CSS3 y JavaScript vanilla. No utiliza fr
 ## Estructura del proyecto
 
 ```text
-contaprado.github.io/
+apecr.com/
 |
 |-- index.html
 |-- README.md

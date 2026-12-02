@@ -32,4 +32,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://contaprado.github.io/sitemap.xml
+Sitemap: https://apecr.com/sitemap.xml
