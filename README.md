@@ -47,7 +47,7 @@ Luego abre `http://localhost:8000`.
 | Fotografía | `index.html` y `assets/images/` | Agrega `assets/images/gabriela.jpg` y reemplaza el marcador comentado |
 | LinkedIn | `index.html` | Perfil en la sección personal, JSON-LD y footer |
 | Preguntas frecuentes | `index.html` | Bloque `faq`; conserva los pares `aria-controls` e `id` |
-| Contactos | `index.html` | WhatsApp `50689168077` y `contaprado26@gmail.com` aparecen en header, contacto y footer |
+| Contactos | `index.html` | WhatsApp `50689168077` y `gprado@apecr.com` aparecen en header, contacto y footer |
 | Colores y tipografías | `assets/css/styles.css` | Bloque `:root` al inicio |
 | Validación y formulario | `assets/js/script.js` | Reglas de validación y endpoint opcional |
 
